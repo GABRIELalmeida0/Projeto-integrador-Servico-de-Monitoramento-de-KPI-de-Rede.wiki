@@ -2,6 +2,8 @@
 
 O sistema de monitoramento de rede consiste em vários serviços Docker que trabalham juntos para monitorar, simular condições de rede e visualizar métricas. Aqui está um resumo do funcionamento:
 
+
+
 1. **Serviço de Monitoramento (`app-metrics`):**
    - Este serviço executa um servidor Python que coleta métricas de rede usando a biblioteca `icmplib`.
    - As métricas, como atraso (delay), jitter e perda de pacotes, são expostas por meio de uma API Flask.
